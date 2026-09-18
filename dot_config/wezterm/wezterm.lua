@@ -9,7 +9,7 @@ config = wezterm.config_builder()
 -- config.color_scheme = 'AdventureTime'
 
 -- because I don't know the path for nu on linux yet lmao
-local out = '/bin/bash'
+local out = '/usr/bin/nu'
 
 if wezterm.target_triple == 'x86_64-pc-windows-msvc' then
     out = 'C:\\Users\\anton\\AppData\\Local\\Programs\\nu\\bin\\nu.exe'
