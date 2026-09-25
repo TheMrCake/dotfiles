@@ -19,8 +19,16 @@ end
 
 config.default_prog = { out }
 
-
--- and finally, return the configuration to wezterm
+-- Event handler to switch tab bar visibility
+wezterm.on('toggle-tabbar', function(window, pane)
+  local overrides = window:get_config_overrides() or {}
+  if overrides.enable_tab_bar == false then
+    overrides.enable_tab_bar = true
+  else
+    overrides.enable_tab_bar = false
+  end
+  window:set_config_overrides(overrides)
+end)
 
 
 local act = wezterm.action
@@ -71,6 +79,11 @@ config.keys = {
         action = wezterm.action.SplitHorizontal { domain = "CurrentPaneDomain" },
     },
     {
+        key = 'T',
+        mods = 'CTRL|SHIFT',
+        action = wezterm.action.EmitEvent 'toggle-tabbar',
+    },
+    {
         key = 'P',
         mods = 'CTRL|SHIFT',
         action = wezterm.action.DisableDefaultAssignment
@@ -81,4 +94,6 @@ config.keys = {
         action = act.ActivateCommandPalette
     },
 }
+
+-- and finally, return the configuration to wezterm
 return config
