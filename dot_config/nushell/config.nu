@@ -17,4 +17,6 @@
 # options using:
 #     config nu --doc | nu-highlight | less -R
 
+use std/clip copy52
+
 alias hx = helix
