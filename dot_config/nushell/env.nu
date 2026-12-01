@@ -18,4 +18,7 @@
 # them for future reference.
 
 $env.EDITOR = "helix"
+$env.PATH = ($env.PATH | prepend /home/antonl/.local/bin)
+$env.PATH = ($env.PATH | prepend /home/antonl/.cargo/bin)
+$env.PATH = ($env.PATH | prepend /home/antonl/miniconda3/bin)
 
