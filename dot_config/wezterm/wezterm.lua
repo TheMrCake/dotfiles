@@ -79,7 +79,7 @@ config.keys = {
         action = wezterm.action.SplitHorizontal { domain = "CurrentPaneDomain" },
     },
     {
-        key = 'T',
+        key = 'F',
         mods = 'CTRL|SHIFT',
         action = wezterm.action.EmitEvent 'toggle-tabbar',
     },
@@ -90,7 +90,7 @@ config.keys = {
     },
     {
         key = 'P',
-        mods = 'ALT',
+        mods = 'ALT|SHIFT',
         action = act.ActivateCommandPalette
     },
 }
