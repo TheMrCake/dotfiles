@@ -13,19 +13,15 @@ hl.config({
     -- },
 })
 
-hl.device({
-    name = "msi-msi-forge-gm340-gaming-mouse",
-    sensitivity = 0,
-    accel_profile = "flat",
-    scroll_factor = 0.5
-})
-
-hl.device({
-    name = "msi-msi-forge-gm340-wireless-gaming-mouse",
-    sensitivity = 0,
-    accel_profile = "flat",
-    scroll_factor = 0.5
-})
+local mouse_names = {"msi-msi-forge-gm340-gaming-mouse", "msi-msi-forge-gm340-wireless-gaming-mouse"}
+for _,mouse_name in ipairs(mouse_names) do
+    hl.device({
+        name = mouse_name,
+        sensitivity = 0,
+        accel_profile = "flat",
+        scroll_factor = 0.5
+    })
+end
 
 hl.gesture({ fingers = 4, direction = "horizontal", action = "workspace" })
 hl.gesture({ fingers = 3, direction = "down",       action = "close" })
