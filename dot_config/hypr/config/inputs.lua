@@ -20,6 +20,13 @@ hl.device({
     scroll_factor = 0.5
 })
 
+hl.device({
+    name = "msi-msi-forge-gm340-wireless-gaming-mouse",
+    sensitivity = 0,
+    accel_profile = "flat",
+    scroll_factor = 0.5
+})
+
 hl.gesture({ fingers = 4, direction = "horizontal", action = "workspace" })
 hl.gesture({ fingers = 3, direction = "down",       action = "close" })
 hl.gesture({ fingers = 3, direction = "up",         action = "fullscreen" })
