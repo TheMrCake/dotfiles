@@ -22,3 +22,6 @@ $env.PATH = ($env.PATH | prepend /home/antonl/.local/bin)
 $env.PATH = ($env.PATH | prepend /home/antonl/.cargo/bin)
 $env.PATH = ($env.PATH | prepend /home/antonl/miniconda3/bin)
 
+$env.CARAPACE_BRIDGES = 'zsh,fish,bash,inshellisense' # optional
+mkdir $"($nu.cache-dir)"
+carapace _carapace nushell | save --force $"($nu.cache-dir)/carapace.nu"

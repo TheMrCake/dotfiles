@@ -20,3 +20,5 @@
 use std/clip copy52
 
 alias hx = helix
+
+source $"($nu.cache-dir)/carapace.nu"
